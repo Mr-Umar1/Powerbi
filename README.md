@@ -111,7 +111,7 @@ Created **20+ core DAX measures** alongside advanced analytical challenges:
 
 ---
 
-*Built by **[Aapka Naam]** | Connect with me on [LinkedIn](Aapka-LinkedIn-Link)*
+*Built by **[Shaikh Umar Shaikh Rafique]** | Connect with me on [LinkedIn](www.linkedin.com/in/shaikh-umar-rafique-859810400)*
 ```[cite: 1]
 
 ---
